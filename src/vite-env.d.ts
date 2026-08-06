@@ -6,6 +6,7 @@ interface ImportMetaEnv {
   readonly VITE_LOGTO_ENDPOINT?: string;
   readonly VITE_LOGTO_APP_ID?: string;
   readonly VITE_GROQ_API_KEY?: string;
+  readonly VITE_API_URL?: string;
 }
 
 interface ImportMeta {
