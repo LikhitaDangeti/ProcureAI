@@ -21,7 +21,7 @@ export const LandingPage: React.FC = () => {
 
           <h1 className="text-4xl md:text-6xl font-extrabold text-slate-100 tracking-tight leading-[1.15] mb-6">
             Autonomous Enterprise Procurement Powered by{' '}
-            <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-indigo-400">
+            <span className="text-transparent bg-clip-text text-gradient-theme">
               12 Autonomous AI Agents
             </span>
           </h1>
@@ -86,7 +86,7 @@ export const LandingPage: React.FC = () => {
                 <div className="flex items-center justify-between mb-3">
                   <span className="text-xs font-mono font-bold text-emerald-400 uppercase">{agent.id}</span>
                   <span className="px-2 py-0.5 text-[9px] font-mono rounded bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
-                    {agent.geminiModel}
+                    AI ENGINE ACTIVE
                   </span>
                 </div>
                 <h3 className="text-base font-bold text-slate-100 mb-2">{agent.name}</h3>

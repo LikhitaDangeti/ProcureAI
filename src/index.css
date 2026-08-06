@@ -139,3 +139,26 @@
 .theme-mono .border-emerald-500\/40 { border-color: rgba(255, 255, 255, 0.2) !important; }
 .theme-mono .shadow-neon-emerald { box-shadow: 0 0 25px -5px rgba(255, 255, 255, 0.3) !important; }
 .theme-mono .text-glow-emerald { text-shadow: 0 0 20px rgba(255, 255, 255, 0.4) !important; }
+
+/* Dynamic Hero Text Gradients */
+.text-gradient-theme {
+  background-image: linear-gradient(to right, rgb(16, 185, 129), rgb(45, 212, 191), rgb(99, 102, 241));
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+.theme-indigo .text-gradient-theme {
+  background-image: linear-gradient(to right, rgb(99, 102, 241), rgb(56, 189, 248), rgb(16, 185, 129)) !important;
+}
+.theme-violet .text-gradient-theme {
+  background-image: linear-gradient(to right, rgb(139, 92, 246), rgb(244, 114, 182), rgb(99, 102, 241)) !important;
+}
+.theme-crimson .text-gradient-theme {
+  background-image: linear-gradient(to right, rgb(239, 68, 68), rgb(251, 146, 60), rgb(220, 38, 38)) !important;
+}
+.theme-amber .text-gradient-theme {
+  background-image: linear-gradient(to right, rgb(245, 158, 11), rgb(253, 224, 71), rgb(249, 115, 22)) !important;
+}
+.theme-mono .text-gradient-theme {
+  background-image: linear-gradient(to right, rgb(255, 255, 255), rgb(161, 161, 170), rgb(255, 255, 255)) !important;
+}
