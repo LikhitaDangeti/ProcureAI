@@ -148,11 +148,11 @@ export const DashboardPage: React.FC = () => {
             className="py-3 px-6 text-xs font-mono tracking-wider uppercase"
           >
             {isExecuting ? (
-              <span>RUNNING GROQ AGENTS...</span>
+              <span>RUNNING AI AGENTS...</span>
             ) : (
               <>
                 <Play className="w-4 h-4 fill-current" />
-                <span>EXECUTE GROQ AGENTS PIPELINE</span>
+                <span>EXECUTE AI AGENTS PIPELINE</span>
               </>
             )}
           </MagneticButton>
