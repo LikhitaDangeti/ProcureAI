@@ -1,7 +1,7 @@
 import React from 'react';
 import { NavLink, useLocation } from 'react-router-dom';
 import { useAuth } from '../auth/AuthContext';
-import { LayoutDashboard, MessageSquare, Cpu, Layers, Activity, CheckCircle2 } from 'lucide-react';
+import { LayoutDashboard, MessageSquare, Cpu, Layers, Activity, CheckCircle2, Settings } from 'lucide-react';
 
 export const Sidebar: React.FC = () => {
   const location = useLocation();
@@ -11,6 +11,7 @@ export const Sidebar: React.FC = () => {
     { name: 'Requisition Execution', path: '/dashboard', icon: <LayoutDashboard className="w-4 h-4" /> },
     { name: '12 AI Agents Pipeline', path: '/agents', icon: <Layers className="w-4 h-4" />, badge: '6 LEAD / 10 SUB' },
     { name: 'Executive AI Chat', path: '/chat', icon: <MessageSquare className="w-4 h-4" />, badge: 'AI LIVE' },
+    { name: 'Cockpit Settings', path: '/settings', icon: <Settings className="w-4 h-4" /> },
   ];
 
   return (

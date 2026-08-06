@@ -14,6 +14,7 @@ export const Navbar: React.FC = () => {
     { label: 'Requisition Execution', path: '/dashboard' },
     { label: '12 AI Agents Suite', path: '/agents' },
     { label: 'Executive AI Chat', path: '/chat' },
+    { label: 'Settings', path: '/settings' },
   ];
 
   return (

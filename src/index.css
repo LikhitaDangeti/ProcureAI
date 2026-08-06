@@ -80,3 +80,51 @@
       linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
   }
 }
+
+/* ==========================================================================
+   THEME STYLING SYSTEM (OVERRIDE RULES)
+   ========================================================================== */
+
+/* Theme Indigo */
+.theme-indigo .text-emerald-400 { color: rgb(99, 102, 241) !important; }
+.theme-indigo .text-emerald-300 { color: rgb(129, 140, 248) !important; }
+.theme-indigo .bg-emerald-500 { background-color: rgb(99, 102, 241) !important; }
+.theme-indigo .hover\:bg-emerald-400:hover { background-color: rgb(79, 70, 229) !important; }
+.theme-indigo .bg-emerald-500\/20 { background-color: rgba(99, 102, 241, 0.2) !important; }
+.theme-indigo .border-emerald-500\/30,
+.theme-indigo .border-emerald-500\/40 { border-color: rgba(99, 102, 241, 0.3) !important; }
+.theme-indigo .shadow-neon-emerald { box-shadow: 0 0 25px -5px rgba(99, 102, 241, 0.4) !important; }
+.theme-indigo .text-glow-emerald { text-shadow: 0 0 20px rgba(99, 102, 241, 0.5) !important; }
+
+/* Theme Violet */
+.theme-violet .text-emerald-400 { color: rgb(139, 92, 246) !important; }
+.theme-violet .text-emerald-300 { color: rgb(167, 139, 250) !important; }
+.theme-violet .bg-emerald-500 { background-color: rgb(139, 92, 246) !important; }
+.theme-violet .hover\:bg-emerald-400:hover { background-color: rgb(124, 58, 237) !important; }
+.theme-violet .bg-emerald-500\/20 { background-color: rgba(139, 92, 246, 0.2) !important; }
+.theme-violet .border-emerald-500\/30,
+.theme-violet .border-emerald-500\/40 { border-color: rgba(139, 92, 246, 0.3) !important; }
+.theme-violet .shadow-neon-emerald { box-shadow: 0 0 25px -5px rgba(139, 92, 246, 0.4) !important; }
+.theme-violet .text-glow-emerald { text-shadow: 0 0 20px rgba(139, 92, 246, 0.5) !important; }
+
+/* Theme Crimson */
+.theme-crimson .text-emerald-400 { color: rgb(239, 68, 68) !important; }
+.theme-crimson .text-emerald-300 { color: rgb(248, 113, 113) !important; }
+.theme-crimson .bg-emerald-500 { background-color: rgb(239, 68, 68) !important; }
+.theme-crimson .hover\:bg-emerald-400:hover { background-color: rgb(220, 38, 38) !important; }
+.theme-crimson .bg-emerald-500\/20 { background-color: rgba(239, 68, 68, 0.2) !important; }
+.theme-crimson .border-emerald-500\/30,
+.theme-crimson .border-emerald-500\/40 { border-color: rgba(239, 68, 68, 0.3) !important; }
+.theme-crimson .shadow-neon-emerald { box-shadow: 0 0 25px -5px rgba(239, 68, 68, 0.4) !important; }
+.theme-crimson .text-glow-emerald { text-shadow: 0 0 20px rgba(239, 68, 68, 0.5) !important; }
+
+/* Theme Amber */
+.theme-amber .text-emerald-400 { color: rgb(245, 158, 11) !important; }
+.theme-amber .text-emerald-300 { color: rgb(251, 191, 36) !important; }
+.theme-amber .bg-emerald-500 { background-color: rgb(245, 158, 11) !important; }
+.theme-amber .hover\:bg-emerald-400:hover { background-color: rgb(217, 119, 6) !important; }
+.theme-amber .bg-emerald-500\/20 { background-color: rgba(245, 158, 11, 0.2) !important; }
+.theme-amber .border-emerald-500\/30,
+.theme-amber .border-emerald-500\/40 { border-color: rgba(245, 158, 11, 0.3) !important; }
+.theme-amber .shadow-neon-emerald { box-shadow: 0 0 25px -5px rgba(245, 158, 11, 0.4) !important; }
+.theme-amber .text-glow-emerald { text-shadow: 0 0 20px rgba(245, 158, 11, 0.5) !important; }

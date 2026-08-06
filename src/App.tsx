@@ -7,12 +7,14 @@ import { LenisProvider } from './components/layout/LenisProvider';
 import { GlobalCanvas } from './components/3d/GlobalCanvas';
 import { Navbar } from './components/layout/Navbar';
 import { Footer } from './components/layout/Footer';
+import { ThemeProvider } from './components/theme/ThemeContext';
 
 import { LandingPage } from './pages/LandingPage';
 import { AuthPage } from './pages/AuthPage';
 import { DashboardPage } from './pages/DashboardPage';
 import { AgentsPage } from './pages/AgentsPage';
 import { ChatPage } from './pages/ChatPage';
+import { SettingsPage } from './pages/SettingsPage';
 
 const AppLayout: React.FC = () => {
   const location = useLocation();
@@ -49,6 +51,14 @@ const AppLayout: React.FC = () => {
               </ProtectedRoute>
             }
           />
+          <Route
+            path="/settings"
+            element={
+              <ProtectedRoute>
+                <SettingsPage />
+              </ProtectedRoute>
+            }
+          />
         </Routes>
       </div>
 
@@ -61,13 +71,15 @@ const AppLayout: React.FC = () => {
 export function App() {
   return (
     <AuthProvider>
-      <ToastProvider>
-        <Router>
-          <LenisProvider>
-            <AppLayout />
-          </LenisProvider>
-        </Router>
-      </ToastProvider>
+      <ThemeProvider>
+        <ToastProvider>
+          <Router>
+            <LenisProvider>
+              <AppLayout />
+            </LenisProvider>
+          </Router>
+        </ToastProvider>
+      </ThemeProvider>
     </AuthProvider>
   );
 }
