@@ -12,11 +12,11 @@ const AuthContext = createContext<AuthContextType | undefined>(undefined);
 
 export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children }) => {
   const [user, setUser] = useState<UserProfile | null>(() => {
-    const saved = localStorage.getItem('aura_user');
+    const saved = localStorage.getItem('procure_user');
     return saved ? JSON.parse(saved) : {
       id: 'usr_01h9x',
       name: 'Alex Vance',
-      email: 'alex.vance@aura-ops.io',
+      email: 'alex.vance@procure-ai.io',
       role: 'Lead Full-Stack Architect',
       avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80',
     };
@@ -37,12 +37,12 @@ export const AuthProvider: React.FC<{ children: React.ReactNode }> = ({ children
       avatarUrl: 'https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=250&q=80',
     };
     setUser(newUser);
-    localStorage.setItem('aura_user', JSON.stringify(newUser));
+    localStorage.setItem('procure_user', JSON.stringify(newUser));
   };
 
   const logout = () => {
     setUser(null);
-    localStorage.removeItem('aura_user');
+    localStorage.removeItem('procure_user');
   };
 
   return (

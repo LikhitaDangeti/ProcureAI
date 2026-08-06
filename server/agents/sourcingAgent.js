@@ -29,7 +29,7 @@ export async function runSourcingAgent(parsedRequirement) {
   return {
     agentId: 'AGENT_2_VENDOR_SOURCING',
     agentName: 'Vendor Sourcing Agent',
-    geminiModel: 'gemini-2.5-pro',
+    geminiModel: 'llama-3.3-70b-versatile',
     subAgents: [subAgent2A_profiler, subAgent2B_riskScreening],
     selectedVendors: subAgent2A_profiler.matchedVendors,
     status: 'SOURCED_AND_SCREENED',

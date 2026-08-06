@@ -27,7 +27,7 @@ export async function runComplianceAgent(dealData) {
   return {
     agentId: 'AGENT_4_COMPLIANCE',
     agentName: 'Transaction Scanning & Policy Agent',
-    geminiModel: 'gemini-2.5-flash',
+    geminiModel: 'llama-3.3-70b-versatile',
     subAgents: [subAgent4A_fraud, subAgent4B_policy],
     complianceResult: 'PASSED',
     cfoSignOffTokenRequired: true,

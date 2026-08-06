@@ -43,7 +43,7 @@ export const AuthPage: React.FC = () => {
       await login(email);
       showToast(
         isSignUp ? 'ACCOUNT CREATED' : 'ACCESS GRANTED',
-        `Welcome to AURA Canvas, ${email.split('@')[0]}`,
+        `Welcome to Procure AI, ${email.split('@')[0]}`,
         'success'
       );
       navigate('/dashboard');
@@ -76,7 +76,7 @@ export const AuthPage: React.FC = () => {
             <button
               type="button"
               onClick={() => {
-                login('github.operator@aura.io');
+                login('github.operator@procure-ai.io');
                 showToast('LOGTO SSO', 'Authenticated via GitHub Provider', 'success');
                 navigate('/dashboard');
               }}
@@ -87,7 +87,7 @@ export const AuthPage: React.FC = () => {
             <button
               type="button"
               onClick={() => {
-                login('passkey.operator@aura.io');
+                login('passkey.operator@procure-ai.io');
                 showToast('LOGTO PASSKEY', 'Biometric Passkey Verified', 'success');
                 navigate('/dashboard');
               }}

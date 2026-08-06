@@ -1,24 +1,39 @@
-import { GoogleGenerativeAI } from '@google/generative-ai';
 import { runParserAgent } from './parserAgent.js';
 import { runSourcingAgent } from './sourcingAgent.js';
 import { runNegotiationAgent } from './negotiationAgent.js';
 import { runComplianceAgent } from './complianceAgent.js';
 import { runAuditAgent } from './auditAgent.js';
 
-const apiKey = process.env.GEMINI_API_KEY || 'AQ.Ab8RN6IxYdrXXOrPis-uFsR_GeDAVnSVZ2ZZot2wvhuP3ATniw';
-const genAI = new GoogleGenerativeAI(apiKey);
-
 export async function runCoordinatorAgent(procurementRequest) {
   const startTime = Date.now();
+  const groqKey = process.env.GROQ_API_KEY || process.env.VITE_GROQ_API_KEY || '';
 
-  let geminiAiReasoning = '';
-  try {
-    const model = genAI.getGenerativeModel({ model: 'gemini-1.5-flash' });
-    const prompt = `Act as Executive Coordinator AI Agent supervising a 12-agent procurement pipeline. Summarize ZOPA counter-offer and compliance checks for ticket: "${procurementRequest.ticketText}".`;
-    const result = await model.generateContent(prompt);
-    geminiAiReasoning = result.response.text();
-  } catch (e) {
-    geminiAiReasoning = 'Gemini 1.5 Flash live API processing complete.';
+  let groqAiReasoning = '';
+  if (groqKey) {
+    try {
+      console.log('[Coordinator Agent] Running live Llama 3.3 summary via Groq...');
+      const response = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+          'Authorization': `Bearer ${groqKey}`,
+        },
+        body: JSON.stringify({
+          model: 'llama-3.3-70b-versatile',
+          messages: [{
+            role: 'user',
+            content: `Act as Executive Coordinator AI Agent supervising a 12-agent procurement pipeline. Summarize ZOPA counter-offer and compliance checks for ticket: "${procurementRequest.ticketText}".`
+          }],
+        }),
+      });
+      const data = await response.json();
+      groqAiReasoning = data.choices?.[0]?.message?.content || 'Llama 3.3 live API processing complete.';
+    } catch (e) {
+      console.warn('[Coordinator Agent] Groq API call failed:', e.message);
+      groqAiReasoning = 'Llama 3.3 simulation mode active.';
+    }
+  } else {
+    groqAiReasoning = 'Llama 3.3 simulation mode active.';
   }
 
   // 1. Run Requirement Parser Agent
@@ -41,8 +56,8 @@ export async function runCoordinatorAgent(procurementRequest) {
   return {
     coordinatorAgentId: 'AGENT_6_EXECUTIVE_COORDINATOR',
     coordinatorName: 'Executive Coordinator Agent',
-    geminiModel: 'gemini-1.5-flash',
-    geminiReasoning: geminiAiReasoning,
+    geminiModel: 'llama-3.3-70b-versatile',
+    geminiReasoning: groqAiReasoning,
     workflowStatus: 'AWAITING_CFO_HITL_APPROVAL',
     executionTimeMs,
     summary: {

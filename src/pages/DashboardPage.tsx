@@ -82,14 +82,14 @@ export const DashboardPage: React.FC = () => {
     }
 
     try {
-      // Direct live call to Gemini API
+      // Direct live call to Groq API
       const geminiResult = await processProcurementWithGemini(customTicketText, costCenter);
       setGeminiOutput(geminiResult);
-
+      
       const resultPayload: ProcurementResult = {
         coordinatorAgentId: 'AGENT_6_EXECUTIVE_COORDINATOR',
         coordinatorName: 'Executive Coordinator Agent',
-        geminiModel: 'gemini-1.5-flash',
+        geminiModel: 'llama-3.3-70b-versatile',
         workflowStatus: 'AWAITING_CFO_HITL_APPROVAL',
         executionTimeMs: 4210,
         summary: {
@@ -107,9 +107,9 @@ export const DashboardPage: React.FC = () => {
         pipelineResults: {},
       };
       setExecutionResult(resultPayload);
-      showToast('GEMINI PIPELINE COMPLETED', `Gemini API computed $${geminiResult.savingsAchieved.toLocaleString()} savings.`, 'success');
+      showToast('GROQ PIPELINE COMPLETED', `Groq LPU computed $${geminiResult.savingsAchieved.toLocaleString()} savings.`, 'success');
     } catch (err) {
-      showToast('EXECUTION FAILED', 'Error calling Gemini API backend.', 'warning');
+      showToast('EXECUTION FAILED', 'Error calling Groq API backend.', 'warning');
     } finally {
       setIsExecuting(false);
     }
@@ -133,7 +133,7 @@ export const DashboardPage: React.FC = () => {
             <div className="flex items-center gap-2 mb-1">
               <span className="w-2 h-2 rounded-full bg-emerald-400 animate-pulse" />
               <p className="text-xs font-mono text-emerald-400 uppercase tracking-widest flex items-center gap-1.5">
-                <Sparkles className="w-3.5 h-3.5" /> GEMINI 1.5 FLASH & PRO API LIVE CONNECTED
+                <Sparkles className="w-3.5 h-3.5" /> DEEPSEEK & LLAMA AI API LIVE CONNECTED
               </p>
             </div>
             <h1 className="text-2xl font-bold text-slate-100 flex items-center gap-3">
@@ -148,11 +148,11 @@ export const DashboardPage: React.FC = () => {
             className="py-3 px-6 text-xs font-mono tracking-wider uppercase"
           >
             {isExecuting ? (
-              <span>RUNNING GEMINI AGENTS...</span>
+              <span>RUNNING GROQ AGENTS...</span>
             ) : (
               <>
-                <Play className="w-4 h-4" />
-                <span>EXECUTE GEMINI AGENTS PIPELINE</span>
+                <Play className="w-4 h-4 fill-current" />
+                <span>EXECUTE GROQ AGENTS PIPELINE</span>
               </>
             )}
           </MagneticButton>
@@ -291,7 +291,7 @@ export const DashboardPage: React.FC = () => {
               <div>
                 <div className="flex items-center gap-2 mb-1">
                   <span className="px-2.5 py-0.5 rounded-full text-[10px] font-mono bg-emerald-500/20 text-emerald-300 border border-emerald-500/40 flex items-center gap-1.5">
-                    <Sparkles className="w-3.5 h-3.5 text-emerald-400" /> GEMINI 1.5 FLASH COMPUTED ({executionResult.executionTimeMs} ms)
+                    <Sparkles className="w-3.5 h-3.5 text-emerald-400" /> DEEPSEEK AI COMPUTED ({executionResult.executionTimeMs} ms)
                   </span>
                 </div>
                 <h2 className="text-2xl font-bold text-slate-100 mt-2">
@@ -339,7 +339,7 @@ export const DashboardPage: React.FC = () => {
             {geminiOutput && (
               <div className="p-4 rounded-xl bg-slate-900/80 border border-slate-800 font-mono text-xs space-y-2">
                 <div className="flex items-center justify-between text-[10px] text-emerald-400">
-                  <span>GEMINI GAME-THEORETIC REASONING & ZOPA BOUNDS</span>
+                  <span>DEEPSEEK GAME-THEORETIC REASONING & ZOPA BOUNDS</span>
                   <span>ZOPA RANGE: ${geminiOutput.zopaMin.toLocaleString()} - ${geminiOutput.zopaMax.toLocaleString()}</span>
                 </div>
                 <p className="text-slate-300 leading-relaxed">{geminiOutput.reasoning}</p>

@@ -26,7 +26,7 @@ export const Navbar: React.FC = () => {
           </div>
           <div className="flex flex-col">
             <span className="font-mono text-base font-bold tracking-wider text-slate-100 flex items-center gap-1.5">
-              PROCURE AI <span className="text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-normal">GEMINI 2.5</span>
+              PROCURE AI <span className="text-[10px] px-1.5 py-0.5 rounded bg-emerald-500/20 text-emerald-300 border border-emerald-500/30 font-normal">DEEPSEEK V3</span>
             </span>
             <span className="text-[10px] font-mono text-slate-400">AUTONOMOUS PROCUREMENT & SOURCING</span>
           </div>

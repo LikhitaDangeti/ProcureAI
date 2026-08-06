@@ -5,7 +5,7 @@ export const AGENTS_REGISTRY: LeadAgentInfo[] = [
     id: 'AGENT_1',
     name: '1. REQUIREMENT PARSER AGENT',
     fileRef: '/server/agents/parserAgent.js',
-    geminiModel: 'gemini-2.5-flash',
+    geminiModel: 'llama-3.3-70b-versatile',
     description: 'Ingests raw unstructured ticket text (Jira/ServiceNow), extracts technical specifications, verifies cost-center budget allocations, and validates schema constraints.',
     subAgents: [
       {
@@ -26,7 +26,7 @@ export const AGENTS_REGISTRY: LeadAgentInfo[] = [
     id: 'AGENT_2',
     name: '2. VENDOR SOURCING AGENT',
     fileRef: '/server/agents/sourcingAgent.js',
-    geminiModel: 'gemini-2.5-pro',
+    geminiModel: 'llama-3.3-70b-versatile',
     description: 'Queries internal PostgreSQL supplier ratings, checks SLA compliance, and cross-screens vendor tax IDs against global watchlists.',
     subAgents: [
       {
@@ -47,7 +47,7 @@ export const AGENTS_REGISTRY: LeadAgentInfo[] = [
     id: 'AGENT_3',
     name: '3. NEGOTIATION AGENT',
     fileRef: '/server/agents/negotiationAgent.js',
-    geminiModel: 'gemini-2.5-pro',
+    geminiModel: 'llama-3.3-70b-versatile',
     description: 'Executes game-theoretic ZOPA counter-offer calculations and drafts multi-turn supplier negotiation email exchanges.',
     subAgents: [
       {
@@ -68,7 +68,7 @@ export const AGENTS_REGISTRY: LeadAgentInfo[] = [
     id: 'AGENT_4',
     name: '4. TRANSACTION SCANNING & POLICY AGENT',
     fileRef: '/server/agents/complianceAgent.js',
-    geminiModel: 'gemini-2.5-flash',
+    geminiModel: 'llama-3.3-70b-versatile',
     description: 'Scans deal transactions for duplicate invoice risks, split-purchasing tricks, FCPA anti-bribery regulations, and GDPR data terms.',
     subAgents: [
       {
@@ -89,7 +89,7 @@ export const AGENTS_REGISTRY: LeadAgentInfo[] = [
     id: 'AGENT_5',
     name: '5. EVIDENCE & AUDIT COMPILER AGENT',
     fileRef: '/server/agents/auditAgent.js',
-    geminiModel: 'gemini-2.5-flash',
+    geminiModel: 'llama-3.3-70b-versatile',
     description: 'Collates prompt logs, email transcripts, and policy badges into an immutable SHA-256 cryptographic audit hash dossier.',
     subAgents: [
       {
@@ -110,7 +110,7 @@ export const AGENTS_REGISTRY: LeadAgentInfo[] = [
     id: 'AGENT_6',
     name: '6. EXECUTIVE COORDINATOR AGENT',
     fileRef: '/server/agents/coordinatorAgent.js',
-    geminiModel: 'gemini-2.5-pro',
+    geminiModel: 'llama-3.3-70b-versatile',
     description: 'Orchestrates full sub-agent pipeline execution, streams live telemetry to React frontend, enforces CFO HITL approval tokens, and issues POs to ERP.',
     subAgents: [],
   },

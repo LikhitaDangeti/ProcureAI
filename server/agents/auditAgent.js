@@ -30,7 +30,7 @@ export async function runAuditAgent(auditPayload) {
   return {
     agentId: 'AGENT_5_AUDIT_COMPILER',
     agentName: 'Evidence & Audit Compiler Agent',
-    geminiModel: 'gemini-2.5-flash',
+    geminiModel: 'llama-3.3-70b-versatile',
     subAgents: [subAgent5A_lineage, subAgent5B_pdfGen],
     cryptographicHash: sha256Hash,
     dossierReady: true,

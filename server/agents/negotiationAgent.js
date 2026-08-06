@@ -23,7 +23,7 @@ export async function runNegotiationAgent(sourcedVendors, budget) {
     simulatedEmailChain: [
       {
         turn: 1,
-        sender: 'AURA Negotiation AI <negotiate@procure-aura.io>',
+        sender: 'Procure AI Negotiation Agent <negotiate@procure-ai.io>',
         recipient: 'Apex Hardware Global <sales@apex-hardware.com>',
         subject: 'RFQ Counter-Proposal: Requisition CC-AI-INFRA-802',
         body: 'Thank you for your initial quote of $142,000. Based on our multi-year enterprise volume SLA and cost-center allocation bounds, our game-theoretic target limit is $129,500 with net-30 terms. Please confirm if this ZOPA bound is acceptable.',
@@ -31,7 +31,7 @@ export async function runNegotiationAgent(sourcedVendors, budget) {
       {
         turn: 2,
         sender: 'Apex Hardware Global <sales@apex-hardware.com>',
-        recipient: 'AURA Negotiation AI',
+        recipient: 'Procure AI Negotiation Agent',
         subject: 'RE: RFQ Counter-Proposal: Requisition CC-AI-INFRA-802',
         body: 'We accept your counter-offer of $129,500 for the 12 NVIDIA H100 Workstation nodes, contingent on quarterly maintenance agreement.',
       },
@@ -41,7 +41,7 @@ export async function runNegotiationAgent(sourcedVendors, budget) {
   return {
     agentId: 'AGENT_3_NEGOTIATION',
     agentName: 'Negotiation Agent',
-    geminiModel: 'gemini-2.5-pro',
+    geminiModel: 'llama-3.3-70b-versatile',
     subAgents: [subAgent3A_strategy, subAgent3B_emailComm],
     negotiatedPrice: 129500,
     savingsAmount: 12500,

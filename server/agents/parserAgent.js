@@ -32,7 +32,7 @@ export async function runParserAgent(rawTicketText, model) {
   return {
     agentId: 'AGENT_1_REQUIREMENT_PARSER',
     agentName: 'Requirement Parser Agent',
-    geminiModel: 'gemini-2.5-flash',
+    geminiModel: 'llama-3.3-70b-versatile',
     subAgents: [subAgent1A_specs, subAgent1B_validation],
     parsedOutput: {
       item: 'Enterprise AI Workstation Cluster',
