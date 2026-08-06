@@ -16,13 +16,13 @@ export const LandingPage: React.FC = () => {
         <div className="max-w-4xl mx-auto">
           <div className="inline-flex items-center gap-2 px-4 py-1.5 rounded-full glass-panel border border-emerald-500/30 text-emerald-300 text-xs font-mono mb-6 shadow-neon-emerald">
             <Cpu className="w-3.5 h-3.5 text-emerald-400" />
-            <span>AUTONOMOUS PROCUREMENT PLATFORM // DEEPSEEK-V3 & LLAMA 3.1</span>
+            <span>AUTONOMOUS PROCUREMENT PLATFORM // ACTIVE</span>
           </div>
 
           <h1 className="text-4xl md:text-6xl font-extrabold text-slate-100 tracking-tight leading-[1.15] mb-6">
             Autonomous Enterprise Procurement Powered by{' '}
             <span className="text-transparent bg-clip-text bg-gradient-to-r from-emerald-400 via-teal-300 to-indigo-400">
-              12 DeepSeek AI Agents
+              12 Autonomous AI Agents
             </span>
           </h1>
 

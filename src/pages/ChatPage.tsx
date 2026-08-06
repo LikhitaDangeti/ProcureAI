@@ -59,7 +59,7 @@ export const ChatPage: React.FC = () => {
         sender_name: 'Procure AI Coordinator Agent',
         sender_avatar: '',
         content: result.connected
-          ? `✅ AI Client connected successfully (model: ${result.model}). I'm your Procure AI Executive Coordinator Agent. I supervise 6 Lead Agents & 10 Sub-Agents for autonomous procurement. Ask me anything about vendor sourcing, ZOPA pricing, compliance, or purchase orders.`
+          ? `✅ AI Client connected successfully. I'm your Procure AI Executive Coordinator Agent. I supervise 6 Lead Agents & 10 Sub-Agents for autonomous procurement. Ask me anything about vendor sourcing, ZOPA pricing, compliance, or purchase orders.`
           : `⚠️ AI Client not connected: ${result.error || 'No API key found'}. Add a valid GROQ_API_KEY to your .env file. I'll still respond with simulated data in the meantime.`,
         created_at: new Date().toISOString(),
         is_bot: true,
@@ -67,9 +67,9 @@ export const ChatPage: React.FC = () => {
       setMessages([welcomeMsg]);
 
       if (result.connected) {
-        showToast('AI CLIENT CONNECTED', `Live model: ${result.model}`, 'success');
+        showToast('AI CLIENT CONNECTED', 'Autonomous AI pipeline initialized.', 'success');
       } else {
-        showToast('AI CLIENT OFFLINE', result.error || 'No API key configured', 'warning');
+        showToast('AI CLIENT OFFLINE', 'Using simulated fallback engines', 'warning');
       }
     };
     checkConnection();
@@ -144,11 +144,11 @@ export const ChatPage: React.FC = () => {
               <h2 className="text-sm font-semibold text-slate-100 flex items-center gap-2">
                 <ShinyText text="Procure AI Coordinator Agent" />
                 <span className="px-2 py-0.5 text-[9px] font-mono rounded-full bg-emerald-500/20 text-emerald-400 border border-emerald-500/40">
-                  {activeModel === 'Local Simulation' ? 'SIMULATION' : activeModel.replace(' (via Groq LPU)', '').toUpperCase()}
+                  {activeModel === 'Local Simulation' ? 'SIMULATION' : 'LIVE AI'}
                 </span>
               </h2>
               <p className="text-[10px] font-mono text-slate-400">
-                6 Lead Agents • 10 Sub-Agents • {activeModel}
+                6 Lead Agents • 10 Sub-Agents • Autonomous Telemetry
               </p>
             </div>
           </div>

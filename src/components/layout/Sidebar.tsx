@@ -10,7 +10,7 @@ export const Sidebar: React.FC = () => {
   const links = [
     { name: 'Requisition Execution', path: '/dashboard', icon: <LayoutDashboard className="w-4 h-4" /> },
     { name: '12 AI Agents Pipeline', path: '/agents', icon: <Layers className="w-4 h-4" />, badge: '6 LEAD / 10 SUB' },
-    { name: 'Executive Gemini Chat', path: '/chat', icon: <MessageSquare className="w-4 h-4" />, badge: 'GEMINI 2.5' },
+    { name: 'Executive AI Chat', path: '/chat', icon: <MessageSquare className="w-4 h-4" />, badge: 'AI LIVE' },
   ];
 
   return (
@@ -51,13 +51,13 @@ export const Sidebar: React.FC = () => {
       </div>
 
       <div>
-        {/* Gemini Active Models Telemetry */}
+        {/* AI Active Models Telemetry */}
         <div className="p-3.5 rounded-xl bg-slate-900/80 border border-slate-800 mb-4">
           <div className="flex items-center justify-between text-[10px] font-mono text-slate-400 mb-2">
             <span className="flex items-center gap-1.5 text-emerald-400">
-              <Activity className="w-3.5 h-3.5" /> GEMINI AI STATUS
+              <Activity className="w-3.5 h-3.5" /> AI ENGINE STATUS
             </span>
-            <span className="text-emerald-400 font-bold">2.5 PRO / FLASH</span>
+            <span className="text-emerald-400 font-bold">ONLINE</span>
           </div>
           <p className="text-[10px] font-mono text-slate-400">6 Lead Agents & 10 Sub-Agents Ready</p>
         </div>

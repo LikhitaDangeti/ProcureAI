@@ -24,7 +24,7 @@ export const AgentsPage: React.FC = () => {
               <ShinyText text="6 Lead Agents & 10 Sub-Agents Suite" />
             </h1>
             <p className="text-xs text-slate-400 max-w-2xl leading-relaxed">
-              Powered by Google Gemini 2.5 Pro & Flash models. Each agent handles a specialized phase of the procurement workflow with strict Zod schemas and SHA-256 cryptographic audit trails.
+              Powered by specialized autonomous AI models. Each agent handles a specialized phase of the procurement workflow with strict Zod schemas and SHA-256 cryptographic audit trails.
             </p>
           </div>
 
@@ -51,7 +51,7 @@ export const AgentsPage: React.FC = () => {
                     {agent.name}
                   </span>
                   <span className="px-2.5 py-1 text-[10px] font-mono rounded-full bg-indigo-500/20 text-indigo-300 border border-indigo-500/30">
-                    {agent.geminiModel}
+                    AI AGENT ENGINE
                   </span>
                 </div>
 
@@ -83,7 +83,7 @@ export const AgentsPage: React.FC = () => {
 
               <div className="mt-6 pt-4 border-t border-slate-800/60 flex items-center justify-between text-[10px] font-mono text-slate-500">
                 <span>STATUS: OPERATIONAL</span>
-                <span className="text-emerald-400">GEMINI API READY</span>
+                <span className="text-emerald-400">AI ENGINE ONLINE</span>
               </div>
             </SpotlightCard>
           ))}

@@ -14,7 +14,7 @@ export const Footer: React.FC = () => {
             <span className="font-mono text-lg font-bold text-slate-100">PROCURE AI</span>
           </div>
           <p className="text-xs text-slate-400 leading-relaxed">
-            Autonomous enterprise procurement & sourcing platform powered by 12 specialized Google Gemini AI Agents with game-theoretic ZOPA counter-offers and SHA-256 cryptographic audit proofs.
+            Autonomous enterprise procurement & sourcing platform powered by 12 specialized autonomous AI Agents with game-theoretic ZOPA counter-offers and SHA-256 cryptographic audit proofs.
           </p>
           <div className="flex items-center gap-3 pt-2">
             <a href="#" className="p-2 rounded-lg bg-slate-900 border border-slate-800 text-slate-400 hover:text-emerald-400 transition-colors">
@@ -40,12 +40,12 @@ export const Footer: React.FC = () => {
         </div>
 
         <div>
-          <h4 className="text-xs font-mono text-emerald-400 uppercase tracking-widest mb-4">GEMINI MODELS</h4>
+          <h4 className="text-xs font-mono text-emerald-400 uppercase tracking-widest mb-4">AGENT STACK</h4>
           <ul className="space-y-2.5 text-xs text-slate-400 font-mono">
-            <li><a href="#" className="hover:text-slate-200 transition-colors">Gemini 2.5 Pro</a></li>
-            <li><a href="#" className="hover:text-slate-200 transition-colors">Gemini 2.5 Flash</a></li>
-            <li><a href="#" className="hover:text-slate-200 transition-colors">Gemini 1.5 Flash</a></li>
+            <li><a href="#" className="hover:text-slate-200 transition-colors">Executive Coordinator</a></li>
             <li><a href="#" className="hover:text-slate-200 transition-colors">ZOPA Negotiation Engine</a></li>
+            <li><a href="#" className="hover:text-slate-200 transition-colors">Audit Dossier Compiler</a></li>
+            <li><a href="#" className="hover:text-slate-200 transition-colors">FCPA Compliance Scanner</a></li>
           </ul>
         </div>
 
@@ -69,7 +69,7 @@ export const Footer: React.FC = () => {
         <span>© 2026 PROCURE AI PLATFORM INC. ALL RIGHTS RESERVED.</span>
         <div className="flex items-center gap-2 text-emerald-400">
           <span className="w-2 h-2 rounded-full bg-emerald-400 animate-ping" />
-          <DecryptedText text="12 GEMINI AGENTS ONLINE" />
+          <DecryptedText text="12 AI AGENTS ONLINE" />
         </div>
       </div>
     </footer>

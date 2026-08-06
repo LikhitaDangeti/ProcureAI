@@ -54,7 +54,7 @@ Return strictly a valid JSON object matching this schema (no markdown, no backti
   "savingsAchieved": Number,
   "vendor": "Best Sourced Supplier Name",
   "costCenter": "${costCenter}",
-  "reasoning": "Game-theoretic ZOPA discount and compliance justification",
+  "reasoning": "Explain in simple, detailed terms that any layperson can understand: 1. Where the data was gathered (e.g. matching the ticket details against internal supplier rating directories and OFAC risk databases). 2. How the budget was analyzed. 3. How the game-theoretic ZOPA (Zone of Possible Agreement) discount range was calculated to achieve a mutually beneficial negotiated final price (including the exact discount percentage from initial budget). 4. How compliance checks confirm alignment with corporate spending policy and regulatory standards.",
   "zopaMin": Number,
   "zopaMax": Number
 }`;
