@@ -1,6 +1,6 @@
 import React, { createContext, useContext, useState, useEffect } from 'react';
 
-export type ThemeName = 'emerald' | 'indigo' | 'violet' | 'crimson' | 'amber';
+export type ThemeName = 'emerald' | 'indigo' | 'violet' | 'crimson' | 'amber' | 'mono';
 
 interface ThemeContextType {
   theme: ThemeName;
@@ -23,7 +23,7 @@ export const ThemeProvider: React.FC<{ children: React.ReactNode }> = ({ childre
   useEffect(() => {
     // Remove existing theme classes from HTML element
     const root = document.documentElement;
-    root.classList.remove('theme-emerald', 'theme-indigo', 'theme-violet', 'theme-crimson', 'theme-amber');
+    root.classList.remove('theme-emerald', 'theme-indigo', 'theme-violet', 'theme-crimson', 'theme-amber', 'theme-mono');
     
     // Add current theme class
     root.classList.add(`theme-${theme}`);

@@ -128,3 +128,14 @@
 .theme-amber .border-emerald-500\/40 { border-color: rgba(245, 158, 11, 0.3) !important; }
 .theme-amber .shadow-neon-emerald { box-shadow: 0 0 25px -5px rgba(245, 158, 11, 0.4) !important; }
 .theme-amber .text-glow-emerald { text-shadow: 0 0 20px rgba(245, 158, 11, 0.5) !important; }
+
+/* Theme Mono */
+.theme-mono .text-emerald-400 { color: rgb(255, 255, 255) !important; }
+.theme-mono .text-emerald-300 { color: rgb(244, 244, 245) !important; }
+.theme-mono .bg-emerald-500 { background-color: rgb(255, 255, 255) !important; }
+.theme-mono .hover\:bg-emerald-400:hover { background-color: rgb(228, 228, 231) !important; }
+.theme-mono .bg-emerald-500\/20 { background-color: rgba(255, 255, 255, 0.1) !important; }
+.theme-mono .border-emerald-500\/30,
+.theme-mono .border-emerald-500\/40 { border-color: rgba(255, 255, 255, 0.2) !important; }
+.theme-mono .shadow-neon-emerald { box-shadow: 0 0 25px -5px rgba(255, 255, 255, 0.3) !important; }
+.theme-mono .text-glow-emerald { text-shadow: 0 0 20px rgba(255, 255, 255, 0.4) !important; }

@@ -57,6 +57,14 @@ const themeOptions: ThemeOption[] = [
     description: 'Warm solar gold tones matching high-end dashboards and premium dark consoles.',
     bgGradient: 'from-amber-500/20 via-amber-600/5 to-transparent',
   },
+  {
+    id: 'mono',
+    name: 'Monochrome Modern',
+    dotColor: 'bg-slate-100',
+    glowColor: 'shadow-white/50',
+    description: 'Clean, minimalist black and white palette offering maximum readability and contrast.',
+    bgGradient: 'from-slate-100/10 via-slate-100/5 to-transparent',
+  },
 ];
 
 export const SettingsPage: React.FC = () => {
